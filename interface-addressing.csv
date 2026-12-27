@@ -1,0 +1,82 @@
+Device,Interface,Observed IPv4,Prefix length,Mask evidence,Role,Gateway or HSRP VIP
+PC-F1,eth0,10.1.10.10,24,CLI or route evidence,DHCP,10.1.10.1
+PC-F2,eth0,10.1.30.10,24,CLI or route evidence,DHCP,10.1.30.1
+PC-A,eth0,10.2.10.10,24,VPCS display,DHCP,10.2.10.1
+PC-B,eth0,10.3.10.10,24,VPCS display,DHCP,10.3.10.1
+PC-C,eth0,10.4.10.10,24,VPCS display,DHCP,10.4.10.1
+PC-D,eth0,10.5.10.10,24,CLI or route evidence,static,10.5.10.1
+DHCP-HQ,E0/0,10.1.40.10,24,Reconstructed design / mask not separately checked,service,-
+CORE-1,E0/0,10.255.1.2,30,Reconstructed design / mask not separately checked,routed,-
+CORE-1,E0/1,10.255.1.6,30,Reconstructed design / mask not separately checked,routed,-
+CORE-1,E0/2,10.255.1.9,30,Reconstructed design / mask not separately checked,routed,-
+CORE-1,E0/3,10.255.1.21,30,Reconstructed design / mask not separately checked,routed,-
+CORE-1,E1/0,10.255.1.33,30,Reconstructed design / mask not separately checked,routed,-
+CORE-1,E1/1,10.255.1.41,30,Reconstructed design / mask not separately checked,routed,-
+CORE-1,E1/2,10.255.1.53,30,Reconstructed design / mask not separately checked,routed,-
+CORE-1,Lo0,10.255.0.1,32,Reconstructed design / mask not separately checked,loopback,-
+CORE-2,E0/0,10.255.1.10,30,Reconstructed design / mask not separately checked,routed,-
+CORE-2,E0/1,10.255.1.14,30,Reconstructed design / mask not separately checked,routed,-
+CORE-2,E0/2,10.255.1.18,30,Reconstructed design / mask not separately checked,routed,-
+CORE-2,E0/3,10.255.1.25,30,Reconstructed design / mask not separately checked,routed,-
+CORE-2,E1/0,10.255.1.37,30,Reconstructed design / mask not separately checked,routed,-
+CORE-2,E1/1,10.255.1.45,30,Reconstructed design / mask not separately checked,routed,-
+CORE-2,E1/2,10.255.1.49,30,Reconstructed design / mask not separately checked,routed,-
+CORE-2,Lo0,10.255.0.2,32,Reconstructed design / mask not separately checked,loopback,-
+DIST-F1A,E0/1,10.255.1.1,30,Reconstructed design / mask not separately checked,routed,-
+DIST-F1A,E0/2,10.255.1.13,30,Reconstructed design / mask not separately checked,routed,-
+DIST-F1A,Vlan10,10.1.10.2,24,Reconstructed design / mask not separately checked,SVI,10.1.10.1
+DIST-F1B,E0/1,10.255.1.5,30,Reconstructed design / mask not separately checked,routed,-
+DIST-F1B,E0/2,10.255.1.17,30,Reconstructed design / mask not separately checked,routed,-
+DIST-F1B,Vlan10,10.1.10.3,24,Reconstructed design / mask not separately checked,SVI,10.1.10.1
+DIST-F2A,E0/1,10.255.1.22,30,Reconstructed design / mask not separately checked,routed,-
+DIST-F2A,E0/2,10.255.1.50,30,Reconstructed design / mask not separately checked,routed,-
+DIST-F2A,Vlan30,10.1.30.2,24,Reconstructed design / mask not separately checked,SVI,10.1.30.1
+DIST-F2A,Vlan40,10.1.40.2,24,Reconstructed design / mask not separately checked,SVI,10.1.40.1
+DIST-F2B,E0/1,10.255.1.26,30,Reconstructed design / mask not separately checked,routed,-
+DIST-F2B,E0/2,10.255.1.54,30,Reconstructed design / mask not separately checked,routed,-
+DIST-F2B,Vlan30,10.1.30.3,24,Reconstructed design / mask not separately checked,SVI,10.1.30.1
+DIST-F2B,Vlan40,10.1.40.3,24,Reconstructed design / mask not separately checked,SVI,10.1.40.1
+EDGE-INET,E0/0,10.255.1.42,30,Reconstructed design / mask not separately checked,routed,-
+EDGE-INET,E0/1,10.255.1.46,30,Reconstructed design / mask not separately checked,routed,-
+EDGE-INET,E0/2,192.0.2.1,30,Reconstructed design / mask not separately checked,Internet,-
+EDGE-INET,Lo0,203.0.113.10,32,CLI or route evidence,VPN-source,-
+EDGE-INET,Tu0,10.255.2.1,30,CLI or route evidence,GRE,-
+CE-D,E0/0,192.0.2.10,30,Reconstructed design / mask not separately checked,Internet,-
+CE-D,E0/1,10.5.10.1,24,Reconstructed design / mask not separately checked,LAN,-
+CE-D,Lo0,203.0.113.30,32,CLI or route evidence,VPN-source,-
+CE-D,Tu0,10.255.2.2,30,CLI or route evidence,GRE,-
+INET-1,E0/0,192.0.2.2,30,Reconstructed design / mask not separately checked,Internet,-
+INET-1,E0/1,192.0.2.5,30,Reconstructed design / mask not separately checked,Internet,-
+INET-2,E0/0,192.0.2.6,30,Reconstructed design / mask not separately checked,Internet,-
+INET-2,E0/1,192.0.2.9,30,Reconstructed design / mask not separately checked,Internet,-
+INET-2,Lo0,203.0.113.20,32,Reconstructed design / mask not separately checked,loopback,-
+P-CORE,E0/0,10.254.1.2,30,Reconstructed design / mask not separately checked,provider,-
+P-CORE,E0/1,10.254.1.5,30,Reconstructed design / mask not separately checked,provider,-
+P-CORE,E0/2,10.254.1.9,30,Reconstructed design / mask not separately checked,provider,-
+P-CORE,E0/3,10.254.1.13,30,Reconstructed design / mask not separately checked,provider,-
+P-CORE,E1/0,10.254.1.17,30,Reconstructed design / mask not separately checked,provider,-
+P-CORE,Lo0,10.254.0.2,32,Reconstructed design / mask not separately checked,loopback,-
+VPN-RR,E0/0,10.254.1.10,30,Reconstructed design / mask not separately checked,provider,-
+VPN-RR,Lo0,10.254.0.254,32,Reconstructed design / mask not separately checked,loopback,-
+CE-HQ,E0/0,10.255.1.34,30,Reconstructed design / mask not separately checked,routed,-
+CE-HQ,E0/1,10.255.1.38,30,Reconstructed design / mask not separately checked,routed,-
+CE-HQ,E0/2,172.31.255.1,30,Reconstructed design / mask not separately checked,CE-PE,-
+CE-HQ,Lo0,10.255.0.101,32,Reconstructed design / mask not separately checked,loopback,-
+PE-HQ,E0/0,172.31.255.2,30,Reconstructed design / mask not separately checked,CE-PE,-
+PE-HQ,E0/1,10.254.1.1,30,Reconstructed design / mask not separately checked,provider,-
+PE-HQ,Lo0,10.254.0.1,32,Reconstructed design / mask not separately checked,loopback,-
+CE-A,E0/0,172.31.255.5,30,Reconstructed design / mask not separately checked,CE-PE,-
+CE-A,E0/1.10,10.2.10.1,24,Reconstructed design / mask not separately checked,LAN,-
+PE-A,E0/0,172.31.255.6,30,Reconstructed design / mask not separately checked,CE-PE,-
+PE-A,E0/1,10.254.1.6,30,Reconstructed design / mask not separately checked,provider,-
+PE-A,Lo0,10.254.0.3,32,Reconstructed design / mask not separately checked,loopback,-
+CE-B,E0/0,172.31.255.9,30,CLI or route evidence,CE-PE,-
+CE-B,E0/1.10,10.3.10.1,24,CLI or route evidence,LAN,-
+PE-B,E0/0,172.31.255.10,30,CLI or route evidence,CE-PE,-
+PE-B,E0/1,10.254.1.14,30,Reconstructed design / mask not separately checked,provider,-
+PE-B,Lo0,10.254.0.4,32,Reconstructed design / mask not separately checked,loopback,-
+CE-C,E0/0,172.31.255.13,30,Reconstructed design / mask not separately checked,CE-PE,-
+CE-C,E0/1.10,10.4.10.1,24,CLI or route evidence,LAN,-
+PE-C,E0/0,172.31.255.14,30,Reconstructed design / mask not separately checked,CE-PE,-
+PE-C,E0/1,10.254.1.18,30,Reconstructed design / mask not separately checked,provider,-
+PE-C,Lo0,10.254.0.5,32,Reconstructed design / mask not separately checked,loopback,-

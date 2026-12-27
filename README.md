@@ -30,6 +30,8 @@ The final V1 review documented **42/42 in-scope directed ICMP checks** across mu
 
 - [Directed connectivity matrix (CSV)](connectivity-matrix.csv)
 - [Addressing and validation notes](validation.md)
+- [Interface addressing register (CSV)](interface-addressing.csv) and [physical links (CSV)](physical-links.csv)
+- [Selected IOS configuration excerpts and verification evidence](configuration-excerpts.md)
 - [Troubleshooting case studies](troubleshooting.md)
 
 These selected lab outputs were reviewed for portfolio publication; raw configurations, keys, device images and the private full evidence archive are not included.

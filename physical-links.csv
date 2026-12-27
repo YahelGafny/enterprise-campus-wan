@@ -1,0 +1,41 @@
+Device A,Port A,Device B,Port B,Verification
+EDGE-INET,E0/0,CORE-1,E1/1,Reconstructed from subnet and topology
+EDGE-INET,E0/1,CORE-2,E1/1,Reconstructed from subnet and topology
+CE-HQ,E0/0,CORE-1,E1/0,Reconstructed from subnet and topology
+CE-HQ,E0/1,CORE-2,E1/0,Reconstructed from subnet and topology
+CORE-1,E0/2,CORE-2,E0/0,Reconstructed from subnet and topology
+CORE-1,E0/0,DIST-F1A,E0/1,Reconstructed from subnet and topology
+CORE-1,E0/1,DIST-F1B,E0/1,Reconstructed from subnet and topology
+CORE-1,E0/3,DIST-F2A,E0/1,Reconstructed from subnet and topology
+CORE-1,E1/2,DIST-F2B,E0/2,Reconstructed from subnet and topology
+CORE-2,E0/1,DIST-F1A,E0/2,Reconstructed from subnet and topology
+CORE-2,E0/2,DIST-F1B,E0/2,Reconstructed from subnet and topology
+CORE-2,E1/2,DIST-F2A,E0/2,Reconstructed from subnet and topology
+CORE-2,E0/3,DIST-F2B,E0/1,Reconstructed from subnet and topology
+ACC-F1,E0/0,DIST-F1A,E0/0,Peer ports observed
+ACC-F1,E0/2,DIST-F1B,E0/0,Peer ports observed
+ACC-F2,E0/0,DIST-F2A,E0/0,Peer ports observed
+ACC-F2,E0/2,DIST-F2B,E0/0,Peer ports observed
+ACC-F1,E0/1,PC-F1,eth0,Switch access port or design / client link reconstructed
+ACC-F2,E0/1,PC-F2,eth0,Switch access port or design / client link reconstructed
+ACC-F2,E0/3,DHCP-HQ,E0/0,Peer ports observed
+EDGE-INET,E0/2,INET-1,E0/0,Reconstructed from subnet and topology
+INET-1,E0/1,INET-2,E0/0,Reconstructed from subnet and topology
+INET-2,E0/1,CE-D,E0/0,Reconstructed from subnet and topology
+CE-HQ,E0/2,PE-HQ,E0/0,Reconstructed from subnet and topology
+PE-HQ,E0/1,P-CORE,E0/0,Reconstructed from subnet and topology
+PE-A,E0/1,P-CORE,E0/1,Reconstructed from subnet and topology
+VPN-RR,E0/0,P-CORE,E0/2,Reconstructed from subnet and topology
+PE-B,E0/1,P-CORE,E0/3,Reconstructed from subnet and topology
+PE-C,E0/1,P-CORE,E1/0,Reconstructed from subnet and topology
+PE-A,E0/0,CE-A,E0/0,Reconstructed from subnet and topology
+PE-B,E0/0,CE-B,E0/0,Intended attachment; live EVE link path requires owner reconciliation
+PE-C,E0/0,CE-C,E0/0,Reconstructed from subnet and topology
+CE-A,E0/1,SW-A,E0/0,Peer ports observed
+CE-B,E0/1,SW-B,E0/0,Intended attachment; live EVE link path requires owner reconciliation
+CE-C,E0/1,SW-C,E0/0,Peer ports observed
+CE-D,E0/1,SW-D,E0/0,Node 34 per owner. Access VLAN 10 USERS
+SW-A,E0/1,PC-A,eth0,Switch access port or design / client link reconstructed
+SW-B,E0/1,PC-B,eth0,Intended attachment; live EVE link path requires owner reconciliation
+SW-C,E0/1,PC-C,eth0,Switch access port or design / client link reconstructed
+SW-D,E0/1,PC-D,eth0,Node 34 per owner. Access VLAN 10 USERS
