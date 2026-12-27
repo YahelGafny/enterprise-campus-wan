@@ -1,0 +1,49 @@
+Source,Destination,Expected,Actual,Loss,Status,Period
+PC-F1,PC-F2,ICMP replies,3/3,0%,PASS,25 Dec native
+PC-F1,PC-A,ICMP replies,1/1,0%,PASS,Final follow-up
+PC-F1,PC-B,ICMP replies,1/1,0%,PASS,Final follow-up
+PC-F1,PC-C,ICMP replies,"3/3, 0% loss",0%,PASS,24 Dec native
+PC-F1,PC-D,ICMP replies,1/1,0%,PASS,Final follow-up
+PC-F1,DHCP-HQ,ICMP replies,1/1,0%,PASS,Final follow-up
+PC-F1,10.1.10.1,ICMP replies,1/1,0%,PASS,Final follow-up
+PC-F2,PC-F1,ICMP replies,1/1,0%,PASS,Final follow-up
+PC-F2,PC-A,ICMP replies,5/5,0%,PASS,23 Dec historical
+PC-F2,PC-B,ICMP replies,1/1,0%,PASS,Final follow-up
+PC-F2,PC-C,ICMP replies,"3/3, 0% loss",0%,PASS,24 Dec native
+PC-F2,PC-D,ICMP replies,1/1,0%,PASS,Final follow-up
+PC-F2,DHCP-HQ,ICMP replies,5/5,0%,PASS,23 Dec historical
+PC-F2,10.1.30.1,ICMP replies,1/1,0%,PASS,Final follow-up
+PC-A,PC-F1,ICMP replies,1/1,0%,PASS,Final follow-up
+PC-A,PC-F2,ICMP replies,5/5,0%,PASS,23 Dec historical
+PC-A,PC-B,ICMP replies,1/1,0%,PASS,Final follow-up
+PC-A,PC-C,ICMP replies,"3/3, 0% loss",0%,PASS,24 Dec native
+PC-A,PC-D,Outside selected matrix,No new probe,N/A,BY DESIGN,Scope
+PC-A,DHCP-HQ,ICMP replies,5/5,0%,PASS,23 Dec historical
+PC-A,10.2.10.1,ICMP replies,1/1,0%,PASS,Final follow-up
+PC-B,PC-F1,ICMP replies,1/1,0%,PASS,Final follow-up
+PC-B,PC-F2,ICMP replies,1/1,0%,PASS,Final follow-up
+PC-B,PC-A,ICMP replies,1/1,0%,PASS,Final follow-up
+PC-B,PC-C,ICMP replies,1/1,0%,PASS,Final follow-up
+PC-B,PC-D,Outside selected matrix,No new probe,N/A,BY DESIGN,Scope
+PC-B,DHCP-HQ,ICMP replies,3/3,0%,PASS,Repair review
+PC-B,10.3.10.1,ICMP replies,1/1,0%,PASS,Final follow-up
+PC-C,PC-F1,ICMP replies,"3/3, 0% loss",0%,PASS,24 Dec native
+PC-C,PC-F2,ICMP replies,"3/3, 0% loss",0%,PASS,24 Dec native
+PC-C,PC-A,ICMP replies,"3/3, 0% loss",0%,PASS,24 Dec native
+PC-C,PC-B,ICMP replies,1/1,0%,PASS,Final follow-up
+PC-C,PC-D,Outside selected matrix,No new probe,N/A,BY DESIGN,Scope
+PC-C,DHCP-HQ,ICMP replies,"3/3, 0% loss",0%,PASS,24 Dec native
+PC-C,10.4.10.1,ICMP replies,1/1,0%,PASS,Final follow-up
+PC-D,PC-F1,ICMP replies,1/1,0%,PASS,Final follow-up
+PC-D,PC-F2,ICMP replies,1/1,0%,PASS,Final follow-up
+PC-D,PC-A,Outside selected matrix,No new probe,N/A,BY DESIGN,Scope
+PC-D,PC-B,Outside selected matrix,No new probe,N/A,BY DESIGN,Scope
+PC-D,PC-C,Outside selected matrix,No new probe,N/A,BY DESIGN,Scope
+PC-D,DHCP-HQ,ICMP replies,1/1,0%,PASS,Final follow-up
+PC-D,10.5.10.1,ICMP replies,1/1,0%,PASS,Final follow-up
+DHCP-HQ,PC-F1,ICMP replies,5/5,0%,PASS,Final follow-up
+DHCP-HQ,PC-F2,ICMP replies,5/5,0%,PASS,23 Dec historical
+DHCP-HQ,PC-A,ICMP replies,5/5,0%,PASS,23 Dec historical
+DHCP-HQ,PC-B,ICMP replies,5/5,0%,PASS,Final follow-up
+DHCP-HQ,PC-C,ICMP replies,"5/5, 0% loss",0%,PASS,24 Dec native
+DHCP-HQ,PC-D,ICMP replies,5/5,0%,PASS,Final follow-up
