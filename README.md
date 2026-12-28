@@ -34,7 +34,19 @@ The final V1 review documented **42/42 in-scope directed ICMP checks** across mu
 - [Selected IOS configuration excerpts and verification evidence](configuration-excerpts.md)
 - [Troubleshooting case studies](troubleshooting.md)
 
-These selected lab outputs were reviewed for portfolio publication; raw configurations, keys, device images and the private full evidence archive are not included.
+## Reproduce the V1 lab
+
+- [EVE-NG import archive (ZIP)](Enterprise-Campus-WAN-V1-EVE-NG.zip): topology, 40 internal links/networks and embedded startup configurations for all 33 nodes.
+- [Per-device startup configurations](configs/): 27 IOS configurations and six VPCS scripts, extracted from the same V1 export.
+
+**Requirements:** EVE-NG Community or compatible edition with the required, legally obtained Cisco IOL L2/L3 images and VPCS. Device images, license files and the private evidence archive are not included. The original image references remain in the lab metadata; choose equivalent installed images if your environment uses different filenames.
+
+1. Download the lab ZIP and import it from the EVE-NG lab/file manager.
+2. Open the imported topology and verify that node templates and images match your installation. The sanitized copy enables the embedded startup configuration for every node.
+3. Before starting the VPN endpoints, replace the illustrative `CHANGE_ME_LAB_ONLY` IKEv1 pre-shared key on both EDGE-INET and CE-D with the same locally chosen lab-only key. The original keys have been removed from both the import archive and individual configs. Run the lab in an isolated emulated network.
+4. Start nodes in manageable groups and allow routing protocols to converge. Inspect DHCP leases on the VPCS nodes (PC-D uses a static address). Use the [connectivity matrix](connectivity-matrix.csv) and [validation notes](validation.md) to repeat the documented checks.
+
+The public import archive was derived from the actual 25 December V1 EVE-NG export. Its XML, device count, configuration coverage and correspondence with the per-device files were checked; a fresh cold-start import and failover have not been independently validated. The startup-config flags were enabled for the public copy, and only the two IPsec pre-shared key values were replaced.
 
 ## V2 | In progress
 
