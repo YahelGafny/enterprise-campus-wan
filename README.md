@@ -1,5 +1,31 @@
 # Enterprise Campus & WAN | EVE-NG
 
+## Interactive Network Portfolio
+
+[**Explore the Interactive 3D Network →**](https://www.yahelgafny.com/)
+
+Explore the network through an interactive visualization featuring:
+
+- Interactive 3D network topology
+- Device-level inspection
+- End-to-end packet walkthroughs
+- Troubleshooting scenarios and verification evidence
+- Guided technical presentation
+
+> **Version overview**
+>
+> **V1** — Implemented and validated lab, including device
+> configurations, connectivity tests and verification evidence
+> available in this repository.
+>
+> **V2** — Expanded MPLS L3VPN architecture, a second customer
+> network and DMVPN backup connectivity currently in development.
+> The interactive topology previews the V2 architecture.
+
+---
+
+## Project Overview
+
 A hands-on network engineering portfolio project by Yahel Gafny. V1 models an enterprise headquarters and four branches connected through simulated service-provider networks, using Cisco IOS in EVE-NG. The lab contains 33 devices (27 IOS devices and six virtual PC clients).
 
 **Status:** V1 functional baseline validated on 25 December 2026, with documented limitations. V2 is in development.
